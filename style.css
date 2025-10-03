@@ -1,0 +1,140 @@
+.container{
+    padding:0;
+    margin:0;
+}
+body{
+    background-color:white;
+}
+.head{
+    text-align:center;
+    margin-bottom: 0%;
+    font-family: cursive;
+    font-size:55px;
+    
+    color:#FF4500;
+
+}
+
+.b1
+{
+    background-image: url('wp8535413.jpg');
+    background-repeat:no-repeat;
+    background-size:cover;
+    padding:30px;
+    border-radius: 10px;
+    background-position: center;
+    margin:30px;
+    height: 100%;
+    opacity: 5;
+    color: white;
+    
+}
+.image1{
+    
+    float:right;
+    width:20%;
+    height:25%;
+}
+.para1{
+    padding:30px;
+    margin:15px;
+    
+   
+    
+}
+
+.b2{
+
+    border-left:black 6px solid;
+    color: black;
+    padding:50px;
+   
+    
+  
+}
+.image2{
+    margin:20px;
+    
+    float:left;
+    width:20%;
+    height:20%
+    
+}
+.heading{
+    
+    text-align:center;
+    color:black;
+    font-family: cursive;
+    font-size:12px;
+    margin-top: 0%;
+    
+}
+.p1{
+    height:50%;
+    width:50%;
+    margin:60px;
+    padding:40px;
+    
+    
+}
+
+.image3{
+
+    margin:20px;
+    float:right;
+    width:20%;
+    height:20%
+}
+.b3{
+    border-right:black 6px solid;
+    color:black;
+    padding:50px;
+    margin:30px;
+    
+}
+.para2{
+
+    text-align:right;
+    padding:30px;
+    margin:35px;
+       
+}
+.logo{
+    margin-top: 20px;
+    justify-content: center;
+    background-color: #003;
+    padding: 75px;
+    padding-left: 40%;
+    color: white;
+   
+}
+
+
+.fa {
+    padding: 20px;
+    font-size: 30px;
+    width: 30px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 50%;
+    margin:9px;
+    
+  
+}
+.fa-facebook{
+    background: #3B5998;
+    color: white;
+} 
+.fa-twitter {  
+    background: #55ACEE;  
+    color: white;  
+  }  
+  
+  .fa-linkedin {  
+    background: #007bb5;  
+    color: white;  
+  }  
+  .fa-instagram {  
+    background: rgb(78, 145, 162);  
+    color: white;  
+  }
